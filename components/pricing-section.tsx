@@ -18,12 +18,12 @@ export function PricingSection({ showHeading = true }: { showHeading?: boolean }
             votre projet.
           </h2>
           <p className="mt-4 text-base text-muted-foreground">
-            Commencez gratuitement, passez à l&apos;offre supérieure quand votre projet grandit.
+            Un dossier à prix unique pour vous lancer, un abonnement pour piloter ensuite.
           </p>
         </FadeIn>
       )}
 
-      <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-3">
         {PRICING_PLANS.map((plan, i) => (
           <FadeIn key={plan.id} delay={i * 0.06}>
             <div
@@ -60,13 +60,19 @@ export function PricingSection({ showHeading = true }: { showHeading?: boolean }
                 </ul>
               </div>
 
-              <Button
-                asChild
-                className="mt-6 w-full"
-                variant={plan.highlighted ? "default" : "outline"}
-              >
-                <Link href={plan.href}>{plan.cta}</Link>
-              </Button>
+              {plan.href ? (
+                <Button
+                  asChild
+                  className="mt-6 w-full"
+                  variant={plan.highlighted ? "default" : "outline"}
+                >
+                  <Link href={plan.href}>{plan.cta}</Link>
+                </Button>
+              ) : (
+                <Button className="mt-6 w-full" variant="outline" disabled>
+                  {plan.cta}
+                </Button>
+              )}
             </div>
           </FadeIn>
         ))}

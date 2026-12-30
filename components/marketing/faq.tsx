@@ -8,9 +8,9 @@ import { FadeIn } from "@/components/fade-in";
 
 const FAQ_ITEMS = [
   {
-    question: "Puis-je essayer sans carte bancaire ?",
+    question: "Le Dossier créateur est-il un abonnement ?",
     answer:
-      "Oui. L'offre Découverte est gratuite et ne demande aucune carte bancaire. Vous pouvez créer un projet complet sur l'année 1 et exporter un PDF avec filigrane pour évaluer l'outil.",
+      "Non. C'est un paiement unique par dossier : 99 € TTC en autonomie, ou 149 € TTC avec l'option attestation, hors honoraires du cabinet. Seul le Pilotage TPE, prévu pour 2027, est un abonnement mensuel.",
   },
   {
     question: "Mes données sont-elles sécurisées ?",
@@ -25,7 +25,7 @@ const FAQ_ITEMS = [
   {
     question: "Qu'est-ce que l'attestation de cohérence ?",
     answer:
-      "C'est un document délivré par un expert-comptable partenaire inscrit à l'Ordre, qui a relu la cohérence de vos hypothèses et de vos calculs. Elle est facturée en direct par le cabinet et n'est pas une certification FinAxis.",
+      "C'est un document délivré par un expert-comptable partenaire inscrit à l'Ordre, qui a relu la cohérence de vos hypothèses et de vos calculs. Ses honoraires s'ajoutent aux 149 € TTC du dossier et sont facturés en direct par le cabinet. Ce n'est pas une certification FinAxis.",
   },
   {
     question: "Puis-je modifier mon dossier après création ?",
@@ -33,7 +33,7 @@ const FAQ_ITEMS = [
       "Oui, à tout moment. Le bouton « Modifier les hypothèses » du tableau de bord vous ramène au parcours de saisie, pré-rempli avec vos données existantes.",
   },
   {
-    question: "Que se passe-t-il si je résilie ?",
+    question: "Que se passe-t-il si je résilie le Pilotage TPE ?",
     answer:
       "Votre abonnement s'arrête à la fin de la période en cours, sans engagement supplémentaire. Vos projets restent accessibles en lecture ; les exports PDF et Excel déjà téléchargés vous restent acquis.",
   },

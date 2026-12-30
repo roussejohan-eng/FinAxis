@@ -15,7 +15,7 @@ export function FinalCta() {
             <span className="font-serif italic font-medium text-turquoise-400">prendra au sérieux</span> ?
           </h2>
           <Button size="lg" variant="accent" className="mt-8" asChild>
-            <Link href="/wizard/nouveau-projet">Commencer gratuitement</Link>
+            <Link href="/wizard/nouveau-projet">Créer mon dossier</Link>
           </Button>
         </FadeIn>
       </div>

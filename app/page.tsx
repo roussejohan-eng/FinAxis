@@ -33,7 +33,7 @@ export default function HomePage() {
             <FadeIn className="mx-auto max-w-2xl text-center">
               <h2 className="text-3xl font-semibold text-navy-700 sm:text-4xl">Tarification</h2>
               <p className="mt-4 text-muted-foreground">
-                Quatre offres claires, sans engagement, pensées pour chaque étape de votre projet.
+                Un dossier à prix unique pour vous lancer, un abonnement pour piloter ensuite.
               </p>
             </FadeIn>
             <div className="mt-12">

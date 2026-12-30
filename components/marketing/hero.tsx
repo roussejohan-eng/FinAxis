@@ -7,8 +7,8 @@ import { FadeIn } from "@/components/fade-in";
 import { AmbientGlow } from "@/components/ambient-glow";
 
 const PROOF_POINTS = [
-  { icon: Wallet, label: "Sans carte bancaire" },
-  { icon: Timer, label: "14 jours d'essai" },
+  { icon: Wallet, label: "Dossier à 99 € TTC, paiement unique" },
+  { icon: Timer, label: "Premier dossier en 30 minutes" },
   { icon: ShieldCheck, label: "Attestation en option par expert-comptable partenaire" },
 ];
 
