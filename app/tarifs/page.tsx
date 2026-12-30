@@ -7,7 +7,7 @@ import { FadeIn } from "@/components/fade-in";
 export const metadata: Metadata = {
   title: "Tarifs",
   description:
-    "Découverte gratuite, Standard, Pro ou Expert avec validation par un expert-comptable partenaire : choisissez l'offre FinAxis adaptée à votre projet.",
+    "Dossier créateur à 99 € TTC, ou 149 € TTC avec attestation d'un expert-comptable partenaire (honoraires en sus), Pilotage TPE à 49,99 € TTC par mois et licence pour les structures d'accompagnement.",
 };
 
 export default function TarifsPage() {
@@ -22,7 +22,7 @@ export default function TarifsPage() {
                 <span className="font-serif italic font-medium text-turquoise-600">Tarification</span>
               </h1>
               <p className="mt-4 text-muted-foreground">
-                Quatre offres claires, sans engagement, pensées pour chaque étape de votre projet.
+                Un dossier à prix unique pour vous lancer, un abonnement pour piloter ensuite.
               </p>
             </FadeIn>
             <div className="mt-14">

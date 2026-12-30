@@ -7,83 +7,65 @@ export interface PricingPlan {
   features: string[];
   featuresIntro?: string;
   cta: string;
-  href: string;
+  /** Absent tant que l'offre n'est pas ouverte : le bouton est alors désactivé. */
+  href?: string;
   highlighted?: boolean;
   badge?: string;
 }
 
 export const PRICING_PLANS: PricingPlan[] = [
   {
-    id: "decouverte",
-    name: "Découverte",
-    priceLabel: "0 € / mois",
-    audience: "Vous voulez tester avant de vous engager",
+    id: "dossier-autonomie",
+    name: "Dossier créateur",
+    priceLabel: "99 € TTC",
+    priceSubLabel: "Paiement unique, par dossier",
+    audience: "Vous montez votre projet et préparez votre financement en autonomie",
     features: [
-      "Prévisionnel Année 1 uniquement",
-      "1 projet actif",
-      "Export PDF avec filigrane FinAxis",
-      "Support par email sous 48h",
+      "Prévisionnel financier complet sur 3 ans",
+      "Trésorerie mensuelle, TVA et plan de financement",
+      "Exports PDF et Excel",
+      "Tableau de bord de votre projet",
     ],
-    cta: "Commencer gratuitement",
-    href: "/wizard/nouveau-projet",
-  },
-  {
-    id: "standard",
-    name: "Standard",
-    priceLabel: "14,99 € HT / mois",
-    priceSubLabel: "soit 17,99 € TTC",
-    audience: "Créateurs solo et petites structures",
-    features: [
-      "Prévisionnel complet sur 3 ans",
-      "Projets illimités",
-      "Exports PDF et Excel sans filigrane",
-      "Tableau de bord complet",
-      "Support email sous 24h",
-    ],
-    cta: "Choisir Standard",
-    href: "/wizard/nouveau-projet",
-  },
-  {
-    id: "pro",
-    name: "Pro",
-    priceLabel: "39,99 € HT / mois",
-    priceSubLabel: "soit 47,99 € TTC",
-    audience: "TPE en croissance et porteurs de projet exigeants",
-    featuresIntro: "Tout Standard, plus :",
-    features: [
-      "Jusqu'à 3 utilisateurs",
-      "Pilotage prévu vs réalisé mensuel",
-      "Alertes de trésorerie automatiques",
-      "Mise à jour continue du dossier bancaire",
-      "Support prioritaire par chat sous 4h",
-    ],
-    cta: "Essayer Pro",
+    cta: "Créer mon dossier",
     href: "/wizard/nouveau-projet",
     highlighted: true,
-    badge: "Le plus populaire",
   },
   {
-    id: "expert",
-    name: "Expert",
-    priceLabel: "Sur devis",
-    priceSubLabel: "À partir de 89 € HT / mois",
-    audience: "Vous voulez la validation par un expert-comptable partenaire",
-    featuresIntro: "Tout Pro, plus :",
+    id: "dossier-attestation",
+    name: "Dossier créateur avec attestation",
+    priceLabel: "149 € TTC",
+    priceSubLabel: "Paiement unique, hors honoraires du cabinet",
+    audience: "Vous voulez faire relire votre dossier avant de le présenter",
+    featuresIntro: "Tout le Dossier créateur, plus :",
     features: [
-      "Revue par un expert-comptable partenaire (1 séance par trimestre incluse)",
-      "Attestation de cohérence par un expert-comptable inscrit à l'Ordre (facturée en direct par le cabinet, à partir de 149 € par dossier)",
-      "Accompagnement personnalisé au montage du dossier bancaire",
+      "Mise en relation avec un expert-comptable partenaire inscrit à l'Ordre",
+      "Attestation de cohérence délivrée par le cabinet, sous sa responsabilité",
+      "Honoraires du cabinet en supplément, facturés en direct",
     ],
-    cta: "Contacter un conseiller",
+    cta: "Créer mon dossier",
     href: "/wizard/nouveau-projet",
+  },
+  {
+    id: "pilotage-tpe",
+    name: "Pilotage TPE",
+    priceLabel: "49,99 € TTC / mois",
+    priceSubLabel: "Abonnement mensuel",
+    audience: "Votre entreprise est lancée et vous voulez suivre vos chiffres",
+    features: [
+      "Comparaison du prévu et du réalisé",
+      "Agrégation de vos comptes bancaires",
+      "Suivi dans la continuité de votre prévisionnel",
+    ],
+    cta: "Disponible en 2027",
+    badge: "Bientôt disponible",
   },
 ];
 
 export const B2B_PLAN = {
-  title: "Vous êtes un incubateur, une CCI ou une structure d'accompagnement ?",
+  title: "Vous êtes un incubateur, une CCI, une BGE ou un réseau de prêt d'honneur ?",
   description:
     "Notre licence B2B2C vous donne accès à un tableau de bord de suivi multi-porteurs, une marque blanche personnalisable et un format d'export standardisé pour vos banques partenaires.",
-  priceLabel: "À partir de 300 € HT / mois par structure",
+  priceLabel: "300 € HT / mois par structure",
   bullets: [
     "Jusqu'à 15 porteurs actifs simultanés",
     "Onboarding et formation inclus",
@@ -94,4 +76,4 @@ export const B2B_PLAN = {
 };
 
 export const PRICING_DISCLAIMER =
-  "Prix hors taxes · TVA 20 % applicable · Résiliable à tout moment · Les honoraires de l'expert-comptable sont facturés en direct par le cabinet partenaire, hors abonnement FinAxis.";
+  "Dossier créateur et Pilotage TPE : prix TTC, TVA 20 % incluse. Licence structures : prix hors taxes. Abonnement Pilotage TPE résiliable à tout moment. Les honoraires de l'expert-comptable s'ajoutent au prix du dossier et sont facturés en direct par le cabinet partenaire.";
